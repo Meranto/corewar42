@@ -1,0 +1,3 @@
+- [User role](user_role.md) — 42 student doing Corewar solo (officially a team of 2)
+- [Norminette workflow](feedback_workflow.md) — run norminette after every step, 25-line function cap
+- [Corewar project](project_corewar.md) — layout, libft, reference binaries; mandatory only
